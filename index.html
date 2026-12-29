@@ -1,475 +1,233 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset='utf-8'>
-    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
-    <title>jishuyadav | Myportal.com</title>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101513">
+    <meta name="description" content="Jishu Yadav is a software developer building useful, thoughtful web products. Explore selected projects, including Trackly, an India-first personal finance app.">
+    <title>Jishu Yadav — Software Developer &amp; Product Builder</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <link href='https://fonts.googleapis.com/css?family=Sofia' rel='stylesheet'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-      * {
-  box-sizing: border-box;
-}
-    body {
-        font-family: 'Sofia';font-size: 22px;
-    }
-    
-    /* Center website */
-    .main {
-        max-width: 1000px;
-        margin: auto;
-    }
-    
-    h1 {
-      font-size: 50px;
-      word-break: break-all;
-    }
-    
-    .row {
-      margin: 8px -16px;
-    }
-    
-    /* Add padding BETWEEN each column */
-    .row,
-    .row > .column {
-      padding: 8px;
-    }
-    /* Create four equal columns that floats next to each other */
-    .column {
-      float: left;
-      width: 25%;
-    }
-    /* Clear floats after rows */ 
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
-}
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Jishu Yadav, home">
+        <span class="brand-mark" aria-hidden="true">JY</span>
+        <span>Jishu Yadav</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-/* Content */
-.content {
-  background-color: white;
-  padding: 10px;
-}    
-    
-/* Responsive layout - makes a two column-layout instead of four columns */
-@media screen and (max-width: 900px) {
-  .column {
-    width: 50%;
-  }
-}
-
-/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 600px) {
-  .column {
-    width: 100%;
-  }
-}
-.fa {
-  padding: 5px;
-  font-size: 30px;
-  width: 36px;
-  text-align: center;
-  text-decoration: none;
-  margin: 5px 12px;
-  border-radius: 50%;
-}
-
-.fa:hover {
-    opacity: 0.7;
-}
-.fa-github{
-  background: black;
-  color: white;
-}
-.fa-facebook {
-  background: #3B5998;
-  color: white;
-}
-.fa-twitter {
-  background: #55ACEE;
-  color: white;
-}
-.fa-linkedin {
-  background: #007bb5;
-  color: white;
-}
-.fa-instagram {
-  background: #E1306C;
-  color: white;
-}
-
-    </style>
-    <link rel='stylesheet' type='text/css' media='screen' href='css/style.css'>
-    <link rel='stylesheet' type='' media ="screen and (max-width: 1170px)"href="css/phone.css">
-    <script src='main.js'></script>
-  <script
-		src="https://code.jquery.com/jquery-3.4.1.js"
-		integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU="
-		crossorigin="anonymous"></script>
-	<script>
-		function SubForm (){
-			$.ajax({
-				url:"https://api.apispreadsheets.com/data/9566/",
-				type:"post",
-				data:$("#myForm").serializeArray(),
-				success: function(){
-					alert("Form Data Submitted :)")
-				},
-				error: function(){
-					alert("There was an error :(")
-				}
-			});
-		}
-	</script>
-</head>
-<body>
-    <nav id="navbar">
-        <div id="logo">
-            <img src="logo.png" alt="EvergreenGarden.com">
+    <main id="main">
+      <section class="hero page-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SOFTWARE DEVELOPER · PRODUCT BUILDER</p>
+          <h1 id="hero-title">Turning thoughtful ideas into <span>useful software.</span></h1>
+          <p class="hero-description">Hi, I’m Jishu. I build web products that make everyday tasks feel simpler—from collaborative platforms to personal finance tools.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="https://docs.google.com/document/d/1_j0AHT71DzLwbLmmzcM94ZvxPxx3wXx910J9QWrAU-U/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="social-links" aria-label="Social profiles">
+            <a href="https://github.com/jishu-yadav" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/jishu-yadav-642ba01a0/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://twitter.com/JishuYadav7" target="_blank" rel="noopener noreferrer">Twitter <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="img/my_image.jpeg" alt="Portrait of Jishu Yadav" width="960" height="1280" fetchpriority="high">
+          </div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Curious by nature.<br>Builder by choice.</span></div>
+          <span class="visual-index" aria-hidden="true">01 — 04</span>
+        </div>
+      </section>
+
+      <section class="principles page-shell" aria-label="Areas of focus">
+        <p>WHAT I BRING TO THE TABLE</p>
         <ul>
-            <li class="item"><a href="#home">Home</a></li>
-            <li class="item"><a href="#Projects-container">Projects</a></li>
-            <li class="item"><a href="#education">Skills</a></li>
-            <li class="item"><a href="#contact">Hire Me </a></li>
-
+          <li>Full-stack development</li>
+          <li>Product-minded engineering</li>
+          <li>Learning through building</li>
         </ul>
-    </nav>
-    <div class="flex-container">
+      </section>
 
-        <div class="flex-child intro">
-          <section id="home">
-             
-            <h1 class="h-primary" style="color:#630000" text-shadow="2px 2px 5px yellow ">Jishu Yadav</h1>
-            
-            <p style="color:black;  font-family :'Berkshire Swash', cursive;">I believe that the best way to predict the future is to create it.</p>
-            <p class="pm" style="color:#630000 ;font-family: 'Berkshire Swash', cursive" >❝Design is not a philosophy it's life...❞</p>
-            <button class="btn" text-color="black" ><a href="#Projects-container">🡻</a></button>
-
-            
-
-          </section>
+      <section class="section page-shell" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A FEW THINGS I’VE MADE</p>
+            <h2 id="projects-title">Selected work<span class="accent">.</span></h2>
+          </div>
+          <p class="section-intro">Side projects and collaborative builds, each starting with a problem worth solving.</p>
         </div>
-        
-        <div class="flex-child portrait">
-            <div class="portray">
-                <img src="img/my_image.jpeg" width="300" height="400" 
-               >
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-art trackly-art" aria-hidden="true">
+              <span class="trackly-orbit orbit-a"></span>
+              <span class="trackly-orbit orbit-b"></span>
+              <span class="trackly-monogram">T<span>.</span></span>
+              <span class="art-caption">PERSONAL FINANCE, MADE CLEARER</span>
+              <span class="art-sparkle">✳</span>
             </div>
-                <h2><span class="text_1" >I am a passionate <br>Web Developer, </span><span class="text_2">I am an active learner.</span></h2>
-            
-           
-        </div>
-        
-      </div>
-    
-   
+            <div class="project-content">
+              <div class="project-topline"><span class="project-type">FINTECH · NEXT.JS</span><span class="project-number">01</span></div>
+              <h3>Trackly</h3>
+              <p>An India-first expense tracker built for everyday money management. Log spending, import bank statements, set budgets, and get AI-assisted receipt insights—with approval kept in your hands.</p>
+              <ul class="tag-list" aria-label="Trackly highlights">
+                <li>Double-entry ledger</li><li>Hindi + English</li><li>AI receipt scanning</li>
+              </ul>
+              <div class="project-links">
+                <a class="text-link" href="https://trackly.jishuyadav.com" target="_blank" rel="noopener noreferrer">Open live app <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/jishu-yadav/trackly" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
+                <a class="text-link text-link-muted" href="https://dev-trackly.jishuyadav.com" target="_blank" rel="noopener noreferrer">Development app <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
 
-<!-- MAIN (Center website) -->
-<div class="main">
+          <article class="project-card">
+            <a class="project-image" href="https://github.com/IIITG-Open-Source/Alumni-Portal" target="_blank" rel="noopener noreferrer" aria-label="View Alumni Portal project">
+              <img src="img/alumniportal.jpeg" alt="Alumni Portal project preview" loading="lazy" width="640" height="360">
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <div class="project-topline"><span class="project-type">COMMUNITY · MERN</span><span class="project-number">02</span></div>
+              <h3>Alumni Portal</h3>
+              <p>A community platform for IIIT Guwahati alumni and students, built with the IIITG Open Source team.</p>
+              <a class="text-link" href="https://github.com/IIITG-Open-Source/Alumni-Portal" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
+          <article class="project-card">
+            <a class="project-image" href="https://github.com/jishu-yadav/akswitch-video-streaming-app" target="_blank" rel="noopener noreferrer" aria-label="View Video Streaming App project">
+              <img src="img/videoapp.jpeg" alt="Video Streaming App project preview" loading="lazy" width="640" height="360">
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <div class="project-topline"><span class="project-type">WEB APPLICATION</span><span class="project-number">03</span></div>
+              <h3>Video Streaming App</h3>
+              <p>A video sharing app with account sign-in and video uploads.</p>
+              <a class="text-link" href="https://github.com/jishu-yadav/akswitch-video-streaming-app" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
-    <h2 style="color: #810034"> The time to build a network is always before you need one.⮯</h2>
-    <hr>
-	<br>
-    <hr>
-    <a href="https://www.linkedin.com/in/jishu-yadav-642ba01a0/" class="fa fa-linkedin"></a>
-    <a href="https://github.com/jishu-yadav" class="fa fa-github"></a>
-    <a href="https://twitter.com/JishuYadav7" class="fa fa-twitter"></a>
-    <a href="https://www.facebook.com/jishu.yadav.503" class="fa fa-facebook"></a>
-    <a href="https://www.instagram.com/cool_jish/" class="fa fa-instagram"></a>
-    <a href="https://docs.google.com/document/d/1_j0AHT71DzLwbLmmzcM94ZvxPxx3wXx910J9QWrAU-U/edit?usp=sharing">My Resume</a>
-    <h1 class="h-primary center" style="background: url('img/ry.png') no-repeat center center/cover">My Projects<a href="#Projects-container">⮯</a></h1>
-    <hr>
-    <section id="Projects-container" style="background: url('img/ry.png') no-repeat center center/cover">
-        
-    <div id="Projects"> 
-             <!-- Portfolio Gallery Grid -->
-     <div class="row">
-	     
-     <div class="column">
-        <div class="content">
-          <img src="img/videoapp.jpeg"  style="width:100%">
-          <h3>Video Streaming App</h3>
-          <p>App where we can easily upload videos after logging in.</p>
-          <a href="https://github.com/jishu-yadav/akswitch-video-streaming-app">Project Link</a>
-        </div>
-      </div>
-       <div class="column">
-        <div class="content">
-          <img src="img/alumniportal.jpeg"  style="width:100%">
-          <h3>Alumni Portal</h3>
-          <p>Alumni Website connected 23000+ IIITG students.Used MERN Stack.</p>
-          <a href="https://github.com/IIITG-Open-Source/Alumni-Portal">Project Link</a>
-        </div>
-      </div>
-      <div class="column">
-        <div class="content">
-          <img src="img/dictionary.jpeg"  style="width:100%">
-          <h3>WordBook App</h3>
-          <p>Provides definition, meaning, example for the searched word.</p>
-          <a href="https://github.com/jishu-yadav/geeky-wordbook">Project Link</a>
-        </div>
-      </div>
-      <div class="column">
-        <div class="content">
-        <img src="img/foodrecipe.jpeg"  style="width:100%">
-          <h3>Food Recipe App</h3>
-          <p>Made for everyone who needs a cooking helper. Made his using Node.js and React.js</p>
-          <a href="https://dazzling-lalande-a23931.netlify.app/">Project Link</a>
-        </div>
-      </div>
-     
+          <article class="project-card">
+            <a class="project-image" href="https://github.com/jishu-yadav/geeky-wordbook" target="_blank" rel="noopener noreferrer" aria-label="View WordBook project">
+              <img src="img/dictionary.jpeg" alt="WordBook dictionary app preview" loading="lazy" width="640" height="360">
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <div class="project-topline"><span class="project-type">LEARNING TOOL</span><span class="project-number">04</span></div>
+              <h3>WordBook</h3>
+              <p>A handy dictionary for looking up definitions, meanings, and example sentences.</p>
+              <a class="text-link" href="https://github.com/jishu-yadav/geeky-wordbook" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
-	     
- 
-      <div class="column">
-        <div class="content">
-        <img src="img/realstate.jpeg"  style="width:100%">
-          <h3>Real State Website</h3>
-          <p>Developed it using DBMS knowledge and Used Node.js , Ejs and Mysql.</p>
-          <a href="https://github.com/Real-State-Office/real-estate-UI">Project Link</a>
-        </div>
-      </div>
-	     
-       <div class="column">
-        <div class="content">
-        <img src="img/chatApp.jpeg"  style="width:100%">
-          <h3>Chat- App</h3>
-          <p>Made this Website for all those who want to chat and connect with others and discuss things.</p>
-          <a href="https://github.com/jish-webdesigner4u/chatApplication">Project Link</a>
-        </div>
-      </div>
-      <div class="column">
-        <div class="content">
-          <img src="img/garden.jpeg"  style="width:100%">
-          <h3>Garden Web</h3>
-          <p>Responsive website built for a garden-nursery business.</p>
-          <a href="https://jishu-yadav.github.io/gardenWeb/index.html">Project Link</a>
-        </div>
-      </div>
-       <div class="column">
-        <div class="content">
-        <img src="img/airbnb.jpeg"  style="width:100%">
-          <h3>Airbnb Clone</h3>
-          <p>This was made using React.js and Node.js. It has a date picker also to select dates.This a simple clone.</p>
-          <a href="https://determined-fermat-55c45a.netlify.app/">Project Link</a>
-        </div>
-      </div>
-   
-	    
+          <article class="project-card">
+            <a class="project-image" href="https://dazzling-lalande-a23931.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Food Recipe App">
+              <img src="img/foodrecipe.jpeg" alt="Food Recipe App project preview" loading="lazy" width="640" height="360">
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <div class="project-topline"><span class="project-type">REACT · NODE.JS</span><span class="project-number">05</span></div>
+              <h3>Food Recipe App</h3>
+              <p>A cooking companion to help find recipes and inspiration for the next meal.</p>
+              <a class="text-link" href="https://dazzling-lalande-a23931.netlify.app/" target="_blank" rel="noopener noreferrer">Visit app <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
-		
-  
-	     
-      <div class="column">
-        <div class="content">
-        <img src="img/extension.jpeg" style="width:100%">
-          <h3>MyChrome<br>Extension</h3>
-          <p>To ease my daily tasks, I had made a chrome extension for myself having all my social media handles there....
-            I made this extension to help myself.
-          </p> <a href="https://jishu-yadav.github.io/extension/popup.html">Project Link</a>
+          <article class="project-card">
+            <a class="project-image" href="https://determined-fermat-55c45a.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Airbnb Clone">
+              <img src="img/airbnb.jpeg" alt="Airbnb Clone project preview" loading="lazy" width="640" height="360">
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <div class="project-topline"><span class="project-type">REACT · NODE.JS</span><span class="project-number">06</span></div>
+              <h3>Airbnb Clone</h3>
+              <p>A booking-inspired web app with a date picker, built as a full-stack learning project.</p>
+              <a class="text-link" href="https://determined-fermat-55c45a.netlify.app/" target="_blank" rel="noopener noreferrer">Visit app <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
         </div>
-      </div>
-      <div class="column">
-        <div class="content">
-        <img src="img/bot.jpeg"  style="width:100%">
-          <h3>Discord-Bot</h3>
-          <p>I made a Discord Bot which is intractive and is able to do sum calculations :)</p>
-          <a href="https://github.com/jish-webdesigner4u/discord-bot">Project Link</a>
-        </div>
-      </div>
-      <div class="column">
-        <div class="content">
-        <img src="img/sudoku.jpeg"  style="width:100%">
-          <h3>Sudoku</h3>
-          <p>In this project, I had used my data structures and algorithm skills and implemented this using backtracking.</p>
-          <a href="https://github.com/jish-webdesigner4u/sudoku">Project Link</a>
-        </div>
-      </div>
-	    
-<!--       <div class="column">
-        <div class="content">
-        <img src="img/fish.jpeg"  style="width:100%">
-          <h3>My Acquarium</h3>
-          <p>I had used some html and intermediate css to make this acquarium.</p>
-          <a href="https://codepen.io/jishu29/full/WNGygqz">Project Link</a>
-        </div>
-      </div>
-      <div class="column">
-        <div class="content">
-        <img src="img/w4u.jpeg"  style="width:100%">
-          <h3>Web For You</h3>
-          <p>Made a website for web community to learn and guide others.</p>
-          <a href="https://codepen.io/jishu29/full/JjbYPvL">Project Link</a>
-        </div>
-      </div> -->
-	     
-      <div class="column">
-        <div class="content">
-        <img src="img/natures.jpeg"  style="width:100%">
-          <h3>Natural Disasters</h3>
-          <p>Collected all types of natural disasters link's and organised them in my website here in this form.</p>
-          <a href="https://jishu-yadav.github.io/nature/natural_disaster.html">Project Link</a>
-        </div>
-      </div>
-	     
-    </div>
-      <!--div class="column">
-        <div class="content">
-        <img src="img/gportal.jpeg"  style="width:100%">
-          <h3>My portfolio</h3>
-          <p>Portfolio for myself to excell in future endeavours.</p>
-          <a href="">Project Link</a>
-        </div>
-      </div-->
-    <!-- END GRID -->
- 
-    </div>
-    <!-- END MAIN -->
-    </section>
-
-    <div class="float-container">
-
-      <div class="float-child skills">
-           <!-- this is an skills section and all styling copied from education section.....-->
-     <section class="page-section" id="education">
-      <div class="container">
-          <div class="text-center">
-              <h2 class="section-heading text-uppercase" style="background: url('img/ry.png') no-repeat center center/cover">Skills and certifications:</h2>
-              <h3 class="section-subheading text-muted">....................................................................................................................</h3>
+        <div class="more-projects">
+          <h3>More projects</h3>
+          <div class="more-projects-grid">
+            <a href="https://github.com/Real-State-Office/real-estate-UI" target="_blank" rel="noopener noreferrer"><span>07 · DATABASES</span><strong>Real Estate Website</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://github.com/jish-webdesigner4u/chatApplication" target="_blank" rel="noopener noreferrer"><span>08 · WEB APP</span><strong>Chat Application</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://jishu-yadav.github.io/gardenWeb/index.html" target="_blank" rel="noopener noreferrer"><span>09 · RESPONSIVE WEB</span><strong>Garden Web</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://jishu-yadav.github.io/extension/popup.html" target="_blank" rel="noopener noreferrer"><span>10 · CHROME EXTENSION</span><strong>Social Links Extension</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://github.com/jish-webdesigner4u/discord-bot" target="_blank" rel="noopener noreferrer"><span>11 · BOT</span><strong>Discord Bot</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://github.com/jish-webdesigner4u/sudoku" target="_blank" rel="noopener noreferrer"><span>12 · ALGORITHM</span><strong>Sudoku Solver</strong><b aria-hidden="true">↗</b></a>
+            <a href="https://jishu-yadav.github.io/nature/natural_disaster.html" target="_blank" rel="noopener noreferrer"><span>13 · REFERENCE</span><strong>Natural Disasters</strong><b aria-hidden="true">↗</b></a>
           </div>
-          <div class="text-center" style="background-color: rgb(230, 243, 221 ,0.5)">
-            <p class="text-muted" >
-            <ul>
-                <li>➥c / c++ , JAVA , Python </li>
-                <li>➥<a href="https://www.coursera.org/api/certificate.v1/pdf/PUH9KLGJ5WR4">Web Designing( Responsive )</a></li>
-                <li>➥<a href="https://d2w8fsc1wkigu3.cloudfront.net/1392338/9d007782e9f4b6f08f7f8f3f58effc48/certificates/courses/eada081e97f5d70d2e381eb4124ce416course_certificate_ed6aed0bqdupzi.pdf">Git</a>, <a href="https://d2w8fsc1wkigu3.cloudfront.net/1392338/9d007782e9f4b6f08f7f8f3f58effc48/certificates/courses/82a415e74fc6a37bb40796c2541d745ecourse_certificate_e0a7a893qdupzi.pdf">Command Line</a></li>
-                <li>➥SQL / MySQL / Database Management, Operating Systems</li>
-                <li>➥<a href="https://www.coursera.org/api/certificate.v1/pdf/G6XMHR6WCLNN">HTML</a>, <a href="https://www.coursera.org/api/certificate.v1/pdf/CMHTERG3B6Q2">CSS</a>, <a href="https://www.coursera.org/api/certificate.v1/pdf/SNQQYJTSPGGB">JS</a></li>
-            </ul>
-            </p>
         </div>
-      </div>
-  </section>
+        <p class="more-work">More experiments on <a href="https://github.com/jishu-yadav" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+      </section>
 
-
-      </div>
-      
-      <div class="float-child education">
-         <!-- Education-->
-     <section class="page-section" id="education">
-      <div class="container">
-          <div class="text-center">
-              <h2 class="section-heading text-uppercase" style="background: url('img/ry.png') no-repeat center center/cover">Education & Experiences</h2>
-              <h3 class="section-subheading text-muted">....................................................................................................................</h3>
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="page-shell about-layout">
+          <div>
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2 id="about-title">Good software starts with <span>curiosity.</span></h2>
           </div>
-          <ul class="timeline">
-              <li>
-                  <div class="timeline-image"><a href="http://iiitg.ac.in/"><img class="rounded-circle img-fluid" src="assets/img/about/IIITG_Logo.jpg"
-                          alt="" /></a> </div>
-                  <div class="text-center">
-                      <div class="text-center"style="background-color: rgb(230, 243, 221 ,0.5)">
-                          <h4>➹2019-2023</h4>
-                          <h4 class="subheading" style="color:#c64756 ">UNDERGRADUATE DEGREE -<br>Indian Institue of Information Technology  <br>Guwahati, India
-                          </h4>
-                      </div>
-                      <div class="text-center" style="background-color: rgb(230, 243, 221 ,0.5)">
-                          <p class="text-muted" >
-                          <ul>
-                              <li>➥B. TECH in Computer Science (CSE).</li>
-                              <li>➥Head Coordinater of Programming Club( Avant)</li>
-                              <li>➥Virtual Intern at Microsoft</li>
-                              <li>➥Core Member of Social and welfare Board Club (Prayatn)
-                              </li>
-                              
-                          </ul>
-                          </p>
-                      </div>
-                  </div>
-              </li>
-              <li class="text-center">
-                  <div class="timeline-image"><a href="https://www.ryaninternational.org/"><img class="rounded-circle img-fluid" src="assets/img/about/7.jpg"
-                          alt="" /></a></div>
-                  <div class="text-center">
-                      <div class="text-center"style="background-color: rgb(230, 243, 221 ,0.5)">
-                          <h4>➹2018</h4>
-                          <h4 class="subheading"style="color:#c64756">INTERMEDIATE - <br> Ryan International School, <br>Raebareli, India
-                          </h4>
-                      </div>
-                      <div class="timeline-center"style="background-color: rgb(230, 243, 221 ,0.5)">
-                          <p class="text-muted">
-                          <ul>
-                              <li>➥ISC Board.</li>
-                              <li>➥PCM with ComputerScience</li>
-                          </ul>
-                          </p>
-                      </div>
-                  </div>
-              </li>
-              <li>
-                  <div class="timeline-image"><a href="https://www.ryaninternational.org/"><img class="rounded-circle img-fluid" src="assets/img/about/7.jpg"
-                          alt="" /></a></div>
-                  <div class="timeline-panel">
-                      <div class="text-center"style="background-color: rgb(230, 243, 221 ,0.5)">
-                          <h4>➹2016</h4>
-                          <h4 class="subheading">High School- <br> Ryan International School, <br>Raebareli, India
-                          </h4>
-                      </div>
-                      <div class="text-center"style="background-color: rgb(230, 243, 221 ,0.5)">
-                          <p class="text-center">
-                          <ul>
-                              <li>➥ICSE Board.</li>
-                          </ul>
-                          </p>
-                      </div>
-                  </div>
-              </li>
-              <li class="timeline-inverted">
-                  <div class="timeline-image">
-                      <h4 >
-                          <a href="mailto:jishuyadavcute88@gmail.com?subject=Wish%20to%20be%20part%20of%20your%20journey%20Jishu"
-                              style="color:#007580">Be the part<br />of My<br />Journey!</a>
-                      </h4>
-                  </div>
-              </li>
-          </ul>
-      </div>
-  </section>
-
-      </div>
-      
-    </div>
-  
-
-
-    <section id="contact">
-        <h1 class="h-primary center">Contact Me!</h1>
-        <div id="contact-box">
-            <form id="myForm">
-                <label>*Name:</label>
-		        <input name="Name:" />
-		        <br/>
-		        <label>*Email:</label>
-		        <input name="Email:" />
-		        <br/>
-		        <label>Phone Number:</label>
-		        <input name="Phone Number:" />
-		        <br/>
-		        <label>*Message:</label>
-		        <input name="Message:" />
-		        <br/>
-                </form>
-            <button onclick='SubForm()' style="font-style:italic;cursor: pointer; font-style:italic;border-radius: 10px;border-color: green;background-color: greenyellow;padding: 125px 10px;margin: 20px;"><b>Submit</b></button>
+          <div class="about-copy">
+            <p>I’m a computer science graduate from IIIT Guwahati who enjoys taking ideas from rough sketches to working products. I care about how software feels to use just as much as how it works under the hood.</p>
+            <p>These days, I’m focused on building practical web experiences, exploring AI-powered workflows, and learning something new with every project.</p>
+            <a class="text-link" href="https://www.linkedin.com/in/jishu-yadav-642ba01a0/" target="_blank" rel="noopener noreferrer">A bit more on LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        
-    </section>
-    
-</body>
+      </section>
+
+      <section class="section page-shell skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TOOLS I WORK WITH</p>
+            <h2 id="skills-title">Skills &amp; learning<span class="accent">.</span></h2>
+          </div>
+          <p class="section-intro">A growing toolkit shaped by coursework, collaboration, and hands-on projects.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group"><h3>Languages</h3><p>C · C++ · Java · Python · JavaScript</p></div>
+          <div class="skill-group"><h3>Web</h3><p>HTML · CSS · React · Node.js</p></div>
+          <div class="skill-group"><h3>Foundations</h3><p>SQL · MySQL · Databases · Operating Systems</p></div>
+          <div class="skill-group"><h3>Education</h3><p>B.Tech, Computer Science<br>IIIT Guwahati · 2019–2023</p></div>
+        </div>
+        <div class="certifications">
+          <p class="eyebrow">CERTIFICATES</p>
+          <div class="certificate-links">
+            <a href="https://www.coursera.org/api/certificate.v1/pdf/PUH9KLGJ5WR4" target="_blank" rel="noopener noreferrer">Responsive Web Design <span aria-hidden="true">↗</span></a>
+            <a href="https://d2w8fsc1wkigu3.cloudfront.net/1392338/9d007782e9f4b6f08f7f8f3f58effc48/certificates/courses/eada081e97f5d70d2e381eb4124ce416course_certificate_ed6aed0bqdupzi.pdf" target="_blank" rel="noopener noreferrer">Git <span aria-hidden="true">↗</span></a>
+            <a href="https://d2w8fsc1wkigu3.cloudfront.net/1392338/9d007782e9f4b6f08f7f8f3f58effc48/certificates/courses/82a415e74fc6a37bb40796c2541d745ecourse_certificate_e0a7a893qdupzi.pdf" target="_blank" rel="noopener noreferrer">Command Line <span aria-hidden="true">↗</span></a>
+            <a href="https://www.coursera.org/api/certificate.v1/pdf/G6XMHR6WCLNN" target="_blank" rel="noopener noreferrer">HTML <span aria-hidden="true">↗</span></a>
+            <a href="https://www.coursera.org/api/certificate.v1/pdf/CMHTERG3B6Q2" target="_blank" rel="noopener noreferrer">CSS <span aria-hidden="true">↗</span></a>
+            <a href="https://www.coursera.org/api/certificate.v1/pdf/SNQQYJTSPGGB" target="_blank" rel="noopener noreferrer">JavaScript <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="page-shell contact-inner">
+          <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+          <h2 id="contact-title">Let’s make something <span>meaningful.</span></h2>
+          <a class="button button-primary" href="mailto:jishuyadavcute88@gmail.com?subject=Let%E2%80%99s%20talk%20about%20a%20project">Email me <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">JY</span><span>Jishu Yadav</span></a>
+      <p>Designed with care. Built to keep learning.</p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
+    </footer>
+  </body>
 </html>
